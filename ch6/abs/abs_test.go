@@ -119,7 +119,7 @@ func BenchmarkAbsStopTimerStartTimer(b *testing.B) {
 }
 
 func BenchmarkAbsParallel(b *testing.B) {
-	b.SetParallelism(2) // 设置并发度为 2 * GOMAXPROCS
+	b.SetParallelism(2) // 设置并行度为 2 * GOMAXPROCS
 	b.RunParallel(func(pb *testing.PB) {
 		for pb.Next() {
 			Abs(-1)
