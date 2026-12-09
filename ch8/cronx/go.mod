@@ -1,6 +1,6 @@
 module cronx
 
-go 1.25.0
+go 1.27.0
 
 require (
 	github.com/go-redsync/redsync/v4 v4.14.0
