@@ -9,6 +9,7 @@
 <p align="center">王佳兴（<a href="https://jianghushinian.cn/about/">@江湖十年</a>）、孔令飞 编著</p>
 
 <p align="center">
+  <a href="https://github.com/jianghushinian/go-programming"><img src="https://img.shields.io/badge/GitHub-go--programming-181717?logo=github&logoColor=white" alt="GitHub 仓库"></a>
   <img src="https://img.shields.io/badge/Go-1.27-00ADD8?logo=go&logoColor=white" alt="Go 1.27">
   <img src="https://img.shields.io/badge/release-v0.0.1-blue" alt="v0.0.1">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License"></a>
@@ -35,6 +36,7 @@
 
 | 资源 | 位置 |
 | --- | --- |
+| 源码仓库 | <https://github.com/jianghushinian/go-programming> |
 | 各章示例源码 | `ch1/` ~ `ch8/` |
 | 各章配套 PPT | [`assets/ppt/`](./assets/ppt) |
 | 书籍封面 | [`assets/imgs/cover.png`](./assets/imgs/cover.png) |

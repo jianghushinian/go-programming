@@ -1,5 +1,7 @@
 # CronX 分布式任务系统
 
+> 本项目为《Go语言程序设计——基础·技巧·应用》第 8 章的配套示例，原仓库地址：<https://github.com/jianghushinian/go-programming/tree/main/ch8/cronx>
+
 ## 项目介绍
 
 CronX 是一个简洁优雅的分布式任务系统，里面有一个 jobWatcher 示例业务实现。
